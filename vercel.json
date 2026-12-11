@@ -1,3 +1,70 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/checklist",
+      "destination": "/checklist-ux",
+      "permanent": false
+    },
+    {
+      "source": "/ux",
+      "destination": "/checklist-ux",
+      "permanent": false
+    },
+    {
+      "source": "/fontes",
+      "destination": "/fontes-que-combinam",
+      "permanent": false
+    },
+    {
+      "source": "/vtclog",
+      "destination": "/portfolio?p=vtclog",
+      "permanent": false
+    },
+    {
+      "source": "/vorigon",
+      "destination": "/portfolio?p=vorigon",
+      "permanent": false
+    },
+    {
+      "source": "/barco",
+      "destination": "/portfolio?p=barco-pirata",
+      "permanent": false
+    },
+    {
+      "source": "/ares",
+      "destination": "/portfolio?p=ares",
+      "permanent": false
+    },
+    {
+      "source": "/presenca",
+      "destination": "/portfolio?p=presenca-estrategica",
+      "permanent": false
+    },
+    {
+      "source": "/armazenagem",
+      "destination": "/portfolio?p=armazenagem-rj",
+      "permanent": false
+    },
+    {
+      "source": "/carimbagem",
+      "destination": "/portfolio?p=carimbagem-etiquetagem",
+      "permanent": false
+    },
+    {
+      "source": "/saude",
+      "destination": "/portfolio?p=setor-de-saude",
+      "permanent": false
+    },
+    {
+      "source": "/news",
+      "destination": "https://www.linkedin.com/pulse/design-que-comunica-henrike-neves-glflf",
+      "permanent": false
+    },
+    {
+      "source": "/orcamento",
+      "destination": "https://www.linkedin.com/in/henrikenevess/",
+      "permanent": false
+    }
+  ]
 }

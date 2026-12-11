@@ -227,3 +227,33 @@ body.travado{overflow:hidden}
 .ms .jan img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
 .ms .tel{position:absolute;right:7%;bottom:-8%;width:24%;background:var(--ink);border-radius:14px;padding:4px;box-shadow:0 18px 34px rgba(5,15,60,.5)}
 .ms .tel img{display:block;width:100%;border-radius:10px;aspect-ratio:390/844;object-fit:cover}
+
+/* ===== v2.1: prancheta mais discreta (não brigar com o conteúdo) ===== */
+body:after{background-image:radial-gradient(circle,rgba(27,27,31,.075) .8px,transparent 1px);background-size:28px 28px;background-position:14px 14px}
+.guias:before,.guias:after{background:rgba(26,71,232,.08)}
+.regua{background-color:rgba(243,241,236,.55);color:#BDBAB3;font-size:9px}
+.regua.h{border-bottom-color:rgba(217,214,206,.55);background-image:linear-gradient(90deg,rgba(27,27,31,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(27,27,31,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(27,27,31,.05) 1px,transparent 1px)}
+.regua.v{border-right-color:rgba(217,214,206,.55);background-image:linear-gradient(rgba(27,27,31,.13) 1px,transparent 1px),linear-gradient(rgba(27,27,31,.08) 1px,transparent 1px),linear-gradient(rgba(27,27,31,.05) 1px,transparent 1px)}
+.regua .mk2{background:rgba(26,71,232,.45)}
+/* seleção mais fina */
+.sel>.bx{border-width:1px;border-color:rgba(26,71,232,.55)}
+.sel>.bx b{width:7px;height:7px;border-width:1px;border-color:rgba(26,71,232,.6)}
+.sel>.bx b:nth-child(1),.sel>.bx b:nth-child(3){top:-4px}.sel>.bx b:nth-child(1),.sel>.bx b:nth-child(4),.sel>.bx b:nth-child(6){left:-4px}
+.sel>.bx b:nth-child(3),.sel>.bx b:nth-child(5),.sel>.bx b:nth-child(8){right:-4px}.sel>.bx b:nth-child(6),.sel>.bx b:nth-child(7),.sel>.bx b:nth-child(8){bottom:-4px}
+.sel>.bx b:nth-child(2){top:-4px;left:calc(50% - 3.5px)}.sel>.bx b:nth-child(7){left:calc(50% - 3.5px)}.sel>.bx b:nth-child(4),.sel>.bx b:nth-child(5){top:calc(50% - 3.5px)}
+.sel>.bx em{font-size:10px;padding:4px 6px;background:rgba(26,71,232,.8)}
+.cursor{opacity:.8}.cursor span{font-size:11px;padding:5px 8px}
+.cota{opacity:.5}
+/* ferramentas e painéis: claros, finos e translúcidos */
+.ferr{background:rgba(255,255,255,.45);border:1px solid rgba(217,214,206,.7);box-shadow:none;opacity:.7}
+.ferr i.on{background:rgba(26,71,232,.12)}
+.ferr svg{stroke:#9C9A95;stroke-width:1.5}.ferr i.on svg{stroke:var(--blue)}
+.painel{background:rgba(255,255,255,.45);border-color:rgba(217,214,206,.7);box-shadow:none;opacity:.7}
+.painel h6{color:#A3A19C;border-bottom-color:rgba(232,229,222,.7)}
+.painel li{color:#8C8A86;font-weight:500}.painel li.on{background:rgba(26,71,232,.08)}
+.painel li s{opacity:.8}
+/* v2.2: ferramentas e painéis sólidos (sem transparência) */
+.ferr,.painel{opacity:1;background:#fff;border-color:var(--line)}
+.ferr svg{stroke:#6E6D72}.ferr i.on{background:#E7ECFF}
+.painel li{color:#55545A}.painel li.on{background:#E7ECFF;color:var(--blue)}
+.painel li s{opacity:1}.painel h6{color:var(--mute);border-bottom-color:var(--soft)}

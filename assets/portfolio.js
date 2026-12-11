@@ -55,5 +55,5 @@
   mo.querySelector('.mo-bg').addEventListener('click',fechar);
   addEventListener('keydown',function(e){if(mo.hidden)return;
     if(e.key==='Escape')fechar();else if(total&&e.key==='ArrowRight')ir(atual+1);else if(total&&e.key==='ArrowLeft')ir(atual-1)});
-  if(location.hash.length>1)abrir(location.hash.slice(1),true);
+  var q=new URLSearchParams(location.search).get('p');if(q){history.replaceState(null,'',location.pathname+'#'+q);abrir(q,true)}else if(location.hash.length>1)abrir(location.hash.slice(1),true);
 })();
