@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://henrikedesigner.vercel.app/sitemap.xml
+Sitemap: https://henrikeneves.vercel.app/sitemap.xml
